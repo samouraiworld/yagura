@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- `go.mod` names Go 1.27.5 as its toolchain, so CI tests and lints with the Go
+  version that builds the image. The minimum Go version stays 1.26.0.
+
 ## [0.7.0] - 2026-11-22
 
 ### Added

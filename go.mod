@@ -2,6 +2,8 @@ module github.com/samouraiworld/yagura
 
 go 1.26.0
 
+toolchain go1.27.5
+
 require (
 	github.com/prometheus/client_golang v1.25.0
 	github.com/prometheus/exporter-toolkit v0.21.0
